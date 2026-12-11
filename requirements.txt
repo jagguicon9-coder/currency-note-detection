@@ -1,0 +1,6 @@
+flask
+numpy>=1.27
+opencv-python-headless>=4.8
+tensorflow-cpu>=2.20
+pyttsx3
+Pillow
